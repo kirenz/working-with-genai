@@ -5,7 +5,7 @@ Regeln für jede KI, die an diesem Kurs arbeitet. Das Repo ist öffentlich. Stru
 - **Zuschnitt:** `docs/kurskonzept-v3.md` legt die Lektionen fest, `docs/kurskonzept-v2.md` den organisatorischen Rahmen. `docs/kursmanifest.json` ordnet Kapitel, Folien und Units einander zu.
 - **Buch zuerst:** erst das Kapitel, dann Folien und Unit daraus. Keine Folie ohne Buchkapitel als Quelle. Lehrfalldaten, Prompts, Vorlagen und Materialien stehen vollständig im Buchtext und als Datei in `material/`, nie nur in einer Unit.
 - **Unit:** Sie darf verdichten und eigene Aufgaben mit anderen Beispielen stellen, muss die Kernerklärung aber selbst vermitteln. Der Buch-Tab ist ein Angebot, keine Voraussetzung für die Lernschritte.
-- **Veröffentlichung ist ein eigener Auftrag** und gehört nicht zur Kapitelarbeit. Das gilt für Seeds und Import auf der Plattform und auch für einen Push auf `main`: Er rendert Buch und Folien und stellt sie sofort auf GitHub Pages.
+- **Veröffentlichung ist ein eigener Auftrag** und gehört nicht zur Kapitelarbeit. Das gilt für Seeds und Import auf der Plattform und auch für einen Push auf `main`: Er rendert Buch und Folien und stellt sie sofort auf GitHub Pages. Kapitelarbeit bleibt bis zu diesem Auftrag auf einem Branch.
 - **`_quarto.yml`** enthält nur, was geschrieben ist. Ein kurzes Buch ist besser als eines mit Platzhalterkapiteln.
 
 ## Lektionen
