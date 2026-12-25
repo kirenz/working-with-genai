@@ -1,13 +1,22 @@
-# Folien für Working with GenAI
+# AGENTS.md: Folien für „Working with GenAI“
 
-Buch zuerst. Ein Deck pro Lektion, in derselben Verzeichnisstruktur wie das zugehörige Buchkapitel. Inhalte aus dem fertigen Kapitel didaktisch verdichten; keine bloße Absatzkopie. Ergänzungen zuerst im Buch festhalten. Sprecherhinweise machen die Folien für die Durchführung nutzbar.
+- **Bestehende Decks** behalten ihren Stil. Dafür gelten beide Abschnitte unten.
+- **Neue und umgebaute Decks** entstehen im Hausstil nach `kirenz/slides-kit`, Ablauf im Abschnitt „Folien aus slides-kit“ der [`../AGENTS.md`](../AGENTS.md). Dafür gilt von hier nur der nächste Abschnitt.
 
-- Reveal.js-Quellen, Konfiguration aus `_quarto.yml`. Deck-Frontmatter: title, subtitle (Modul und Lektion), book-source (relativer Buchpfad). Keine neuen Plugins voraussetzen.
-- Die Länge folgt dem Lernziel. Eine kurze Grundlagen- oder Orientierungslektion darf ein kurzes Deck bekommen; 7–10 Folien sind keine Pflicht. Eine Aussage oder Aufgabe je Folie, verständliche Titel. Für Grundlagen eignen sich Erklärung und kommentiertes Beispiel; für Praxis unter anderem ein sichtbares Ergebnis, Gegenüberstellung, geführter Auftrag und anschließende Auswertung. Keine Arbeitsphase oder Portfolio-Folie ohne entsprechenden Zweck.
-- Sichtbarer Text indirekt/unpersönlich; bei nötiger Ansprache Sie. Sprecherhinweise ebenfalls indirekt, mit konkreter Moderation, Zeit und erwarteten Antworten. Keine Wir/Du-Anrede außerhalb von kopierbaren Prompts.
-- Zu jeder inhaltlichen Folie `::: {.notes}` mit vollständigen Hinweisen, nicht nur Stichworten. Bei Live-Demo Schritte und Auffangweg bei fehlendem Konto nennen. Keine noch nicht vorhandenen Videos verlinken.
-- Quelllinks konkret dort, wo produkt- oder rechtsbezogene Aussagen vorkommen; keine erfundenen Zitate. Beispielantworten als konstruiert kennzeichnen.
-- Diagramme als einfache Mermaid-Flows oder native Tabellen/Spalten. Bestehende Bilder unter ../../images/ verwenden; keine Bildplatzhalter und keine neuen Personenporträts.
-- Vorhandene Klassen: .stage, .kicker, .two-col, .card, .accent, .small, .sources. Zudem Quarto .columns/.column, .fragment und .notes. Keine neuen CSS-Abhängigkeiten erfinden.
-- Übungen ohne Zusatzkauf; Varianten als optional markieren. Lernstoff darf anspruchsvoll sein, Bedienung bleibt geführt.
-- Nutzer hat die ausführliche gemeinsame Durchsicht auf später verschoben. Bei einer beauftragten Veröffentlichung genügen gezielte Inhalts- und Zuordnungsprüfungen, ein Renderlauf und die notwendigen Veröffentlichungskontrollen. Die Freigabe muss den jeweiligen Veröffentlichungsumfang abdecken.
+## Inhalt und Ansprache
+
+- Buch zuerst, ein Deck je Lektion in derselben Ordnerstruktur wie das Kapitel. Das fertige Kapitel didaktisch verdichten, keine Absätze kopieren. Ergänzungen zuerst im Buch festhalten.
+- Die Länge folgt dem Lernziel, ein kurzes Deck ist in Ordnung. Eine Aussage oder Aufgabe je Folie, verständliche Titel. Grundlagen bekommen Erklärung und kommentiertes Beispiel, Praxis etwa ein sichtbares Ergebnis, eine Gegenüberstellung oder einen geführten Auftrag mit Auswertung. Arbeitsphasen und Portfolio-Folien nur mit klarem Zweck.
+- Sichtbarer Text und Sprecherhinweise sind indirekt formuliert, bei nötiger Ansprache mit „Sie“. Kein wir und kein du außerhalb kopierbarer Prompts.
+- Jede inhaltliche Folie hat `::: {.notes}` mit ausformulierter Moderation, Zeit und erwarteten Antworten. Bei einer Live-Demo stehen dort die Schritte und der Ausweg bei fehlendem Konto. Nur Videos verlinken, die es schon gibt.
+- Produkt- und Rechtsaussagen direkt an der Stelle mit Quelle verlinken, keine erfundenen Zitate. Beispielantworten als konstruiert kennzeichnen.
+- Übungen kommen ohne Zusatzkauf aus, Varianten sind als optional markiert. Der Stoff darf anspruchsvoll sein, die Bedienung bleibt geführt.
+- Vorhandene Bilder aus `../../images/` verwenden, keine Platzhalter und keine neuen Personenporträts.
+
+## Technik der bestehenden Decks
+
+- Konfiguration aus `_quarto.yml`. Im Deckkopf stehen `title`, `subtitle` (Modul und Lektion) und `book-source` (relativer Buchpfad).
+- Klassen: `.stage`, `.kicker`, `.two-col`, `.card`, `.accent`, `.small`, `.sources`, dazu `.columns`, `.column`, `.fragment` und `.notes` aus Quarto. Keine neuen Plugins oder CSS-Abhängigkeiten.
+- Diagramme als einfache Mermaid-Flows oder als Tabellen und Spalten.
+
+Was vor einer Veröffentlichung geprüft wird, steht in [`../README.md`](../README.md) unter „Gemeinsame Durchsicht steht aus“. Die Freigabe muss den jeweiligen Umfang abdecken.
